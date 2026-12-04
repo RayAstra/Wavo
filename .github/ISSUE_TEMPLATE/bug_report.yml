@@ -1,0 +1,79 @@
+
+name: Bug Report
+description: Report a problem or something that isn't working correctly in Wavo.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report a bug.
+        Please provide enough information for us to understand and reproduce the problem.
+
+  - type: input
+    id: version
+    attributes:
+      label: Wavo version
+      description: Which version of Wavo are you using?
+      placeholder: "e.g. 1.0.0"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      options:
+        - Windows
+        - Android
+        - Both
+        - Other
+    validations:
+      required: true
+
+  - type: input
+    id: os
+    attributes:
+      label: Operating system
+      description: Include the OS version if known.
+      placeholder: "e.g. Windows 11 24H2 / Android 15"
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Describe the bug
+      description: Explain what went wrong.
+      placeholder: Describe the issue clearly.
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      description: List the steps that cause the issue.
+      placeholder: |
+        1. Open Wavo
+        2. Go to...
+        3. Select...
+        4. The issue occurs
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behaviour
+      description: What did you expect to happen?
+    validations:
+      required: true
+
+  - type: textarea
+    id: additional
+    attributes:
+      label: Screenshots or additional information
+      description: Add relevant screenshots or details. Do not include passwords, tokens, or private information.
+    validations:
+      required: false
